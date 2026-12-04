@@ -1501,7 +1501,7 @@ function Check-Updates {
         Update-StatusBar "Checking for updates..." "Info"
     }
 
-    $versionUrl  = "https://raw.githubusercontent.com/Zwey6754/zapret-GUI-on-PowerShell/main/.service/version.txt"
+    $versionUrl  = "https://github.com/Zwey6754/zapret-GUI-on-PowerShell/blob/Zapret-2/.service/version.txt"
     $apiUrl      = "https://api.github.com/repos/Zwey6754/zapret-GUI-on-PowerShell/releases/latest"
     $updaterPath = Join-Path $ScriptPath "utils\updater.ps1"
 
